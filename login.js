@@ -1,1 +1,1 @@
-function scanFingerprint() { return true; }
+function scanFingerprintAuth() { return true; }
